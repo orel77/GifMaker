@@ -1,0 +1,7 @@
+﻿  linkedList.c
+C:\Users\Magshimim\Documents\Magshimim\course 2\Magshimim_gifMaker\linkedList.c(148,36): warning C4028: formal parameter 1 different from declaration
+C:\Users\Magshimim\Documents\Magshimim\course 2\Magshimim_gifMaker\linkedList.c(149,1): warning C4029: declared formal parameter list different from definition
+C:\Users\Magshimim\Documents\Magshimim\course 2\Magshimim_gifMaker\linkedList.c(182,41): warning C4028: formal parameter 1 different from declaration
+C:\Users\Magshimim\Documents\Magshimim\course 2\Magshimim_gifMaker\linkedList.c(194,3): warning C4033: 'changeFrameIndex' must return a value
+C:\Users\Magshimim\Documents\Magshimim\course 2\Magshimim_gifMaker\linkedList.c(202): warning C4716: 'changeFrameIndex': must return a value
+  Magshimim_gifMaker.vcxproj -> C:\Users\Magshimim\Documents\Magshimim\course 2\Magshimim_gifMaker\x64\Debug\Magshimim_gifMaker.exe
